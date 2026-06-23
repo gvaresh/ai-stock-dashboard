@@ -1,0 +1,69 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Build outputs
+dist/
+build/
+.next/
+out/
+.nuxt/
+.output/
+.vite/
+
+# NX cache
+.nx/cache
+.nx/workspace-data
+tmp/
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Database
+prisma/migrations/*.sql.bak
+*.db
+*.sqlite
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Runtime
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage
+coverage/
+.nyc_output/
+*.lcov
+
+# IDE
+.idea/
+.vscode/
+!.vscode/extensions.json
+!.vscode/settings.json
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# SSL certs (never commit)
+*.pem
+*.key
+*.crt
+*.p12
+
+# Docker volumes
+.docker/
+
+# TypeScript
+*.tsbuildinfo

@@ -1,0 +1,5 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": { "outDir": "../../dist/apps/api" },
+  "exclude": ["jest.config.ts", "src/**/*.spec.ts", "node_modules"]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "shared-utils",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "library",
+  "root": "libs/shared-utils",
+  "sourceRoot": "libs/shared-utils/src",
+  "targets": {
+    "lint": { "executor": "@nx/eslint:lint", "options": { "lintFilePatterns": ["libs/shared-utils/**/*.ts"] } }
+  },
+  "tags": ["scope:shared", "type:lib"]
+}
